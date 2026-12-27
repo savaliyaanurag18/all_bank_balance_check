@@ -121,6 +121,7 @@ th, td { text-align: left; vertical-align: top; padding: 14px 20px 14px 0; borde
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px 48px; }
 .foot p { max-width: 34em; }
 .foot nav { display: flex; flex-wrap: wrap; gap: 4px 28px; font-weight: 700; }
+.foot nav, .foot nav a { min-width: 0; }
 .foot nav a { padding: 6px 0; }
 
 @media (max-width: 860px) {
