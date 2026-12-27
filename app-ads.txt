@@ -1,0 +1,4 @@
+# app-ads.txt: who may sell ads in the All Bank Balance Checker app
+# Replace pub-0000000000000000 with your own AdMob publisher ID
+# (AdMob > Settings > Account information), then remove the # from the last line.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
